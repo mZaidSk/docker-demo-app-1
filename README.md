@@ -14,6 +14,11 @@ A basic Hello World Express application, dockerized and configured.
    ```
    The application will listen on port `3001`.
 
+## Endpoints
+
+- `GET /` - Returns "Hello World from Application 1!"
+- `GET /health` - Returns JSON `{"status":"UP"}` indicating health status
+
 ## Running with Docker (Standalone)
 
 1. Build the image:
