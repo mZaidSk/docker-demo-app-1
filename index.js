@@ -4,6 +4,7 @@ const port = process.env.PORT || 3001;
 
 app.get('/', (req, res) => {
   res.send('Hello World from Application 1!');
+  res.send("green deployment")
 });
 
 app.get('/health', (req, res) => {
