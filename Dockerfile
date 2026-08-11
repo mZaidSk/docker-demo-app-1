@@ -7,6 +7,7 @@ COPY package*.json ./
 RUN npm install --only=production
 
 COPY index.js ./
+COPY public ./public
 
 EXPOSE 3001
 
